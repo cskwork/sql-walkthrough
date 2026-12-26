@@ -1,6 +1,6 @@
 ---
 name: sql-walkthrough
-description: "Explain batch/SQL/aggregation logic to a non-expert who asks 'why this value / is it safe / does it overwrite?'. Answer with numbered source lines + the real rows those lines read + per-line ①②③ arithmetic on those rows + a results table where only the input changes + a counter-example (the condition that is NOT there). Use this shape from the first reply instead of prose."
+description: "Explain MyBatis, batch SQL, upserts or aggregation to non-experts asking \"why this value\", \"is it safe\" or \"does it overwrite\". First reply must show numbered source lines, real rows, per-line arithmetic, a results table varying only input and a counter-example."
 ---
 
 # sql-walkthrough
